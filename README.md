@@ -4,7 +4,7 @@
 
 This is a simple Usage & Billing System built with Node.js, Express, MongoDB, and React.
 
-The system provides three services: **Gym, Co-working Space, and Meeting Room**. Each service has a fixed capacity and its own pricing.
+The system provides three services: **Gym, parking Space, and Meeting Room**. Each service has a fixed capacity and its own pricing.
 
 A user can select any service, start using it, and checkout when finished. The system checks the available capacity, tracks the usage time, and calculates the final bill during checkout.
 
@@ -142,7 +142,7 @@ When the user checks out, `activeUsers` is decreased and the slot becomes availa
 
 ## 7. Important assumptions
 
-* Three services are available: Gym, Co-working Space, and Meeting Room.
+* Three services are available: Gym, parking Space, and Meeting Room.
 * Each service can have its own capacity and pricing.
 * A user cannot use the same service multiple times at the same time.
 * No JWT or authentication is used because it is not required for this assignment.
