@@ -28,7 +28,6 @@ cd backend
 npm install
 ```
 
-Add your MongoDB Atlas connection string in the `.env` file.
 
 **Frontend:**
 
